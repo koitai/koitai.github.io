@@ -1,0 +1,871 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>美人师尊沦陷记_向日葵小说阅读_仙侠言情在线阅读</title>
+<meta name="description" content="美人师尊沦陷记by向日葵小说阅读专题，提供仙侠师尊言情作品介绍、人物解析、章节更新资讯与线上阅读指南，向日葵原创书城持续连载。">
+<meta name="keywords" content="美人师尊沦陷记,向日葵小说阅读,仙侠言情,师尊文,向日葵原创书城">
+<meta name="theme-color" content="#3b2a6b">
+<link rel="preconnect" href="https://picsum.photos">
+<style>
+:root{
+  --main:#5a3ea8;
+  --main-deep:#3b2a6b;
+  --accent:#e88b3a;
+  --ink:#1f1b2e;
+  --ink-soft:#4a4460;
+  --bg:#f6f4fb;
+  --card:#ffffff;
+  --line:#e2dcf0;
+  --ok:#2d9a6a;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(59,42,107,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-text-size-adjust:100%;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--main);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(1180px,92vw);margin-inline:auto;}
+.skip{
+  position:absolute;left:-9999px;top:0;background:var(--main);color:#fff;padding:.6rem 1rem;z-index:99;
+}
+.skip:focus{left:.5rem;top:.5rem;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,244,251,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.7rem 0;
+}
+.logo{
+  font-size:1.18rem;font-weight:800;letter-spacing:.5px;color:var(--main-deep);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:1.5rem;height:1.5rem;border-radius:50%;
+  background:conic-gradient(from 30deg,var(--main),var(--accent),var(--main));
+  display:inline-block;flex:0 0 auto;
+}
+.logo:hover{text-decoration:none;}
+.nav-toggle{
+  border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.45rem .7rem;font-size:.95rem;color:var(--main-deep);cursor:pointer;
+  display:none;
+}
+.nav{display:flex;gap:.2rem;flex-wrap:wrap;align-items:center;}
+.nav a{
+  padding:.45rem .7rem;border-radius:9px;font-size:.95rem;color:var(--ink-soft);font-weight:600;
+}
+.nav a:hover{background:#ece7f8;color:var(--main-deep);text-decoration:none;}
+.nav a.active{background:var(--main);color:#fff;}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#3b2a6b 0%,#5a3ea8 55%,#8a5fc4 100%);
+  color:#fff;padding:3.2rem 0 3.6rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% -10%;height:60%;
+  background:radial-gradient(ellipse at 50% 0%,rgba(232,139,58,.35),transparent 70%);
+  pointer-events:none;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center;position:relative;z-index:1;
+}
+.hero h1{font-size:clamp(1.6rem,4vw,2.5rem);line-height:1.3;margin:.4rem 0 1rem;}
+.hero p{color:#e8e2f7;font-size:1.02rem;margin:0 0 1rem;}
+.eyebrow{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+  padding:.25rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:1px;
+}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:999px;
+  padding:.7rem 1.5rem;font-weight:700;font-size:.96rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover{background:#f39c4f;color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 18px rgba(232,139,58,.4);}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5);}
+.btn-ghost:hover{background:rgba(255,255,255,.24);color:#fff;text-decoration:none;transform:translateY(-2px);}
+.hero-cover{
+  border-radius:20px;overflow:hidden;box-shadow:0 18px 40px rgba(20,10,50,.45);
+  border:5px solid rgba(255,255,255,.18);transform:rotate(-1.5deg);transition:transform .3s ease;
+}
+.hero-cover:hover{transform:rotate(0deg) translateY(-4px);}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.6rem;}
+.hero-stats div{font-size:.85rem;color:#cfc4ea;}
+.hero-stats b{display:block;font-size:1.35rem;color:#fff;}
+
+/* sections */
+section{padding:3.2rem 0;}
+.section-head{max-width:760px;margin-bottom:1.8rem;}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .5rem;color:var(--main-deep);}
+.section-head p{margin:0;color:var(--ink-soft);}
+.tagline{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:2px;text-transform:uppercase;}
+
+/* cards */
+.grid{display:grid;gap:1.3rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+  transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease;
+}
+.card:hover{transform:translateY(-5px);border-color:#c3b4e8;box-shadow:0 14px 30px rgba(59,42,107,.16);}
+.card h3{margin:.2rem 0 .6rem;font-size:1.12rem;color:var(--main-deep);}
+.card p{margin:0;color:var(--ink-soft);font-size:.95rem;}
+.card .num{
+  font-size:1.6rem;font-weight:800;color:#cdbdf0;line-height:1;
+}
+
+/* book detail */
+.detail-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:2rem;align-items:start;}
+.cover-frame{
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);
+}
+.meta-list{list-style:none;padding:0;margin:1rem 0;display:grid;grid-template-columns:repeat(2,1fr);gap:.5rem .9rem;font-size:.92rem;}
+.meta-list li{color:var(--ink-soft);}
+.meta-list b{color:var(--ink);}
+.inline-tags{display:flex;gap:.5rem;flex-wrap:wrap;margin:1rem 0;}
+.tag{
+  background:#efeafb;color:var(--main-deep);border-radius:999px;padding:.22rem .75rem;font-size:.82rem;font-weight:600;
+  border:1px solid #ded3f5;cursor:pointer;transition:.15s;
+}
+.tag:hover{background:var(--main);color:#fff;}
+.tag.selected{background:var(--main-deep);color:#fff;border-color:var(--main-deep);}
+.react-bar{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.2rem;align-items:center;}
+.react-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.5rem 1rem;
+  font-size:.9rem;cursor:pointer;color:var(--ink-soft);display:inline-flex;gap:.4rem;align-items:center;
+  transition:.18s;font-family:inherit;
+}
+.react-btn:hover{border-color:var(--main);color:var(--main-deep);}
+.react-btn.on{background:var(--main);color:#fff;border-color:var(--main);}
+.react-btn.fav.on{background:var(--accent);border-color:var(--accent);}
+
+/* search / list */
+.toolbar{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;margin-bottom:1.2rem;}
+.search-box{
+  flex:1 1 260px;display:flex;gap:.5rem;
+}
+.search-box input{
+  flex:1;padding:.65rem 1rem;border-radius:999px;border:1px solid var(--line);font-size:.95rem;
+  background:#fff;color:var(--ink);font-family:inherit;
+}
+.search-box input:focus{border-color:var(--main);outline:none;box-shadow:0 0 0 3px rgba(90,62,168,.15);}
+.chapter-list{display:grid;gap:1rem;grid-template-columns:repeat(2,1fr);}
+.chapter{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem 1.1rem;
+  transition:.18s;display:flex;justify-content:space-between;gap:1rem;align-items:flex-start;
+}
+.chapter:hover{border-color:#c3b4e8;transform:translateY(-3px);}
+.chapter h3{margin:0 0 .3rem;font-size:1rem;color:var(--main-deep);}
+.chapter p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+.chapter .no{font-size:.8rem;color:var(--accent);font-weight:800;white-space:nowrap;}
+.hidden{display:none !important;}
+.empty-note{color:var(--ink-soft);font-size:.95rem;padding:1rem 0;}
+
+/* comments */
+.comment{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem 1.2rem;margin-bottom:.9rem;
+}
+.comment-head{display:flex;align-items:center;gap:.7rem;margin-bottom:.5rem;}
+.avatar{
+  width:2.2rem;height:2.2rem;border-radius:50%;background:linear-gradient(135deg,var(--main),var(--accent));
+  color:#fff;display:grid;place-items:center;font-weight:700;font-size:.9rem;flex:0 0 auto;
+}
+.comment-head b{font-size:.92rem;}
+.comment-head span{font-size:.8rem;color:#8b84a3;}
+.comment p{margin:0;font-size:.94rem;color:var(--ink-soft);}
+.comment-more{margin-top:.6rem;font-size:.88rem;background:none;border:none;color:var(--main);cursor:pointer;padding:0;font-family:inherit;font-weight:600;}
+.comment-reply{margin-top:.6rem;padding-top:.6rem;border-top:1px dashed var(--line);font-size:.9rem;color:var(--ink-soft);}
+
+/* faq */
+details.faq{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.2rem;margin-bottom:.8rem;
+}
+details.faq summary{
+  cursor:pointer;font-weight:700;color:var(--main-deep);list-style:none;display:flex;justify-content:space-between;gap:1rem;
+  font-size:1rem;
+}
+details.faq summary::-webkit-details-marker{display:none;}
+details.faq summary::after{content:"＋";color:var(--accent);font-weight:800;}
+details.faq[open] summary::after{content:"－";}
+details.faq p{margin:.7rem 0 0;color:var(--ink-soft);font-size:.94rem;}
+
+/* news */
+.news-item{display:flex;gap:1rem;align-items:flex-start;padding:1rem;background:#fff;border:1px solid var(--line);border-radius:12px;transition:.18s;}
+.news-item:hover{transform:translateY(-3px);border-color:#c3b4e8;}
+.news-item .date{font-size:.8rem;color:var(--accent);font-weight:800;white-space:nowrap;}
+.news-item h3{margin:0 0 .25rem;font-size:1rem;color:var(--main-deep);}
+.news-item p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+
+/* footer */
+footer{
+  background:var(--main-deep);color:#cfc4ea;padding:2.6rem 0 1.4rem;margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+footer h4{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+footer p{margin:0 0 .5rem;font-size:.9rem;line-height:1.8;}
+footer a{color:#d9cdf3;font-size:.9rem;}
+footer a:hover{color:var(--accent);}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;
+  font-size:.82rem;color:#a79ac6;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* floating */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--main);color:#fff;border:none;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.25s;z-index:80;box-shadow:var(--shadow);
+  max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal{
+  position:fixed;inset:0;background:rgba(20,12,45,.55);display:grid;place-items:center;z-index:90;
+  padding:1rem;opacity:0;pointer-events:none;transition:.22s;
+}
+.modal.show{opacity:1;pointer-events:auto;}
+.modal-box{
+  background:#fff;border-radius:16px;padding:1.6rem;max-width:520px;width:100%;box-shadow:0 20px 50px rgba(0,0,0,.3);
+}
+.modal-box h3{margin:0 0 .8rem;color:var(--main-deep);}
+.modal-box p{color:var(--ink-soft);font-size:.94rem;}
+.modal-close{
+  margin-top:1rem;background:var(--main);color:#fff;border:none;border-radius:999px;padding:.6rem 1.4rem;
+  font-family:inherit;font-weight:700;cursor:pointer;
+}
+
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .hero-cover{max-width:420px;margin-inline:auto;transform:none;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.5rem .8rem;gap:.15rem;
+    box-shadow:0 12px 24px rgba(59,42,107,.12);
+    display:none;
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.65rem .8rem;}
+  .site-header{position:sticky;}
+  .header-inner{position:relative;}
+  .grid-3,.grid-2,.chapter-list{grid-template-columns:1fr;}
+  .detail-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  section{padding:2.4rem 0;}
+  .meta-list{grid-template-columns:1fr;}
+  .hero-stats{gap:1.1rem;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"美人师尊沦陷记_向日葵小说阅读_仙侠言情在线阅读",
+  "url":"https://www.example.com/meirenshizun-lunxian-ji",
+  "description":"美人师尊沦陷记by向日葵小说阅读专题，提供仙侠师尊言情作品介绍、人物解析、章节更新资讯与线上阅读指南。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example.com/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Book",
+  "name":"美人师尊沦陷记",
+  "author":{"@type":"Person","name":"向日葵"},
+  "bookFormat":"https://schema.org/EBook",
+  "inLanguage":"zh-CN",
+  "genre":["仙侠言情","师尊文","古风幻想"],
+  "publisher":{"@type":"Organization","name":"向日葵原创书城"},
+  "description":"美人师尊沦陷记是向日葵创作的仙侠言情作品，讲述清冷师尊与执念弟子之间跨越百年恩怨的相逢与救赎，可在向日葵小说阅读平台线上阅读。",
+  "isbn":"9780000000001",
+  "numberOfPages":"288"
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">美人师尊沦陷记</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单 ☰</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#intro">作品简介</a>
+      <a href="#world">世界观</a>
+      <a href="#chapters">章节导读</a>
+      <a href="#comments">读者评论</a>
+      <a href="#news">更新资讯</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">向日葵原创 · 仙侠言情连载</span>
+        <h1>美人师尊沦陷记：清冷师尊与执念弟子的百年重逢</h1>
+        <p>《美人师尊沦陷记》是向日葵在向日葵小说阅读平台连载的古风仙侠言情作品。故事以九重云台为起点，写尽师徒之间一场跨越百年的试探与救赎。本页汇总作品档案、人物关系、世界观设定与读者讨论，方便新读者了解故事脉络，也方便老读者回溯前期铺垫。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#chapters">查看章节导读</a>
+          <a class="btn btn-ghost" href="#intro">进入作品档案</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>128</b>已更新章节</div>
+          <div><b>4.9</b>读者综合评分</div>
+          <div><b>2026.12</b>最近更新</div>
+        </div>
+      </div>
+      <div class="hero-cover">
+        <img src="https://picsum.photos/seed/shizun-cover/720/940" alt="美人师尊沦陷记仙侠言情书封，云雾中的云台山门与月下背影" width="720" height="940" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section id="intro">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">作品档案</span>
+        <h2>关于《美人师尊沦陷记》与向日葵小说阅读</h2>
+        <p>作品信息、题材定位与阅读入口一次性讲清楚，帮助你在开始阅读前建立完整期待。</p>
+      </div>
+      <div class="detail-grid">
+        <div class="cover-frame">
+          <img src="https://picsum.photos/seed/shizun-detail/640/800" alt="美人师尊沦陷记内页插画，月下师尊执剑立于青云石阶" width="640" height="800" loading="lazy">
+        </div>
+        <div>
+          <h3 style="margin-top:0;color:var(--main-deep);">一次关于师徒、身份与自我救赎的仙侠书写</h3>
+          <p>《美人师尊沦陷记》把传统的师门结构放在一个更微妙的心理场域里：身为青云台第十七代掌门的宋青梧，以冷面与律条约束自己，也约束门下弟子。她守着上古留下的护阵，守着一句无人续写的旧约。而由她捡回山门的弟子顾云舟，在百年后以一种近乎偏执的姿态回到山前，把沉默与试探一层层剖开。</p>
+          <p>向日葵在写作中把修仙体系与人物情感绑在同一条线上：境界每上一层，心结也深一层。读者跟随主角完成的不只是修为攀爬，更是一次对旧日谎言的剥除。因此这本作品在向日葵小说阅读上架后，长期停留在仙侠言情分类的推荐位。</p>
+          <ul class="meta-list">
+            <li><b>作品名：</b>美人师尊沦陷记</li>
+            <li><b>作者：</b>向日葵</li>
+            <li><b>题材：</b>仙侠言情 / 师尊文</li>
+            <li><b>状态：</b>连载中</li>
+            <li><b>首发平台：</b>向日葵小说阅读</li>
+            <li><b>阅读方式：</b>网页端与移动端同步</li>
+            <li><b>视角：</b>双线交替叙述</li>
+            <li><b>篇幅：</b>预计三十五万字</li>
+          </ul>
+          <div class="inline-tags" id="tagRow" aria-label="题材标签筛选">
+            <button class="tag selected" data-tag="all">全部</button>
+            <button class="tag" data-tag="仙侠">仙侠</button>
+            <button class="tag" data-tag="师尊">师尊</button>
+            <button class="tag" data-tag="虐爱">虐爱</button>
+            <button class="tag" data-tag="HE倾向">HE倾向</button>
+          </div>
+          <div class="react-bar">
+            <button class="react-btn" id="likeBtn" aria-pressed="false">♡ 点赞 <span id="likeCount">386</span></button>
+            <button class="react-btn fav" id="favBtn" aria-pressed="false">☆ 加入书单</button>
+            <button class="react-btn" id="copyBtn">🔗 复制本页链接</button>
+            <button class="react-btn" id="shareBtn">↗ 分享给书友</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORLD -->
+  <section id="world" style="background:#fff;">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">设定与亮点</span>
+        <h2>九重云台的世界观，以及三条贯穿全书的线索</h2>
+        <p>《美人师尊沦陷记》的仙侠设定并不炫技，它更多是把规则写实：山门的清规、护阵的代价、师徒名分的重量，全都成为推动情感的力量。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="num">01</div>
+          <h3>青云九阶与境界相扣</h3>
+          <p>从引气到化虚，每一个境界都对应一次心性的检验。宋青梧的修为在书中鲜少表现，却屡屡在护阵将倾时显露。境界于她不是凭仗，而是拖延秘密被揭开的代价。向日葵把境界描写与情绪起伏对齐，让战斗场面成为人物关系的注脚。</p>
+        </article>
+        <article class="card">
+          <div class="num">02</div>
+          <h3>师徒名分与规则困扰</h3>
+          <p>山门以《青梧律》约束弟子，其中最锋利的一条是不得对师长动念。顾云舟的每一次越界都在律条与真心之间徘徊，而宋青梧的冷淡既是自持，也是保护。两人反复拉扯的那句话——“你可知师徒之礼”，构成了全书最具张力的对话支点。</p>
+        </article>
+        <article class="card">
+          <div class="num">03</div>
+          <h3>旧约与真相的层层剥开</h3>
+          <p>护阵之下埋着上古旧约，而旧约背后牵连着宋青梧的身世与顾云舟被弃荒野的真相。线索并不依赖突如其来的反转，而是依靠伏笔的回收：一句记不清的叮嘱、一枚残缺的玉佩、一次未完成的传音，最终都指向同一个因果。</p>
+        </article>
+        <article class="card">
+          <div class="num">04</div>
+          <h3>群像与副线人物</h3>
+          <p>山门里的师姐云栖、执事长老、药庐少年，各自有独立的动机。他们不是工具人，而是把主角的处境映照得更清楚。读者在向日葵小说阅读的评论区里，讨论最多的副线角色是那位总在恰当时候出现、又总在关键时刻退后的药庐少年。</p>
+        </article>
+        <article class="card">
+          <div class="num">05</div>
+          <h3>叙事节奏与语言质感</h3>
+          <p>前半程以克制的短句铺陈日常，后半程在真相临近时逐渐收紧。向日葵的叙述有一种安静的冷意，长句与短句交替，读起来像山间的雾，缓慢但层次分明。这种质感让《美人师尊沦陷记》在同类题材中辨识度很高。</p>
+        </article>
+        <article class="card">
+          <div class="num">06</div>
+          <h3>阅读体验与平台福利</h3>
+          <p>在向日葵小说阅读的网页端阅读，章节排版支持字号调节与夜间模式，进度会自动保存。作品更新后，读者可在个人书架收到提醒。想回看前期伏笔的读者，也可以直接在本页的章节导读里按线索定位到对应段落。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHAPTERS -->
+  <section id="chapters">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">章节导读</span>
+        <h2>分段导读：按线索与情绪检索全书</h2>
+        <p>以下按题材标签整理出几条阅读线索，可直接搜索关键词或点击标签筛选，快速定位你想回看的段落。</p>
+      </div>
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="chapterSearch" class="skip">搜索章节</label>
+          <input id="chapterSearch" type="search" placeholder="输入关键词，例如：护阵、旧约、药庐、山门" autocomplete="off">
+        </div>
+        <div class="inline-tags" id="chapterTags" style="margin:0;">
+          <button class="tag selected" data-tag="all">全部</button>
+          <button class="tag" data-tag="仙侠">仙侠</button>
+          <button class="tag" data-tag="师尊">师尊</button>
+          <button class="tag" data-tag="虐爱">虐爱</button>
+          <button class="tag" data-tag="HE倾向">HE倾向</button>
+        </div>
+      </div>
+      <div class="chapter-list" id="chapterList">
+        <article class="chapter" data-tag="仙侠 师尊">
+          <div>
+            <h3>第一段：青云台山门与归来的弟子</h3>
+            <p>顾云舟在百年后重回山门，宋青梧依旧守着护阵。两人重逢的第一句话是关于礼数与名分的试探，气氛克制而紧。这一段奠定了全书“平静下的暗涌”的基调，也是许多新读者判断是否入坑的关键段落。</p>
+          </div>
+          <span class="no">ch.01-08</span>
+        </article>
+        <article class="chapter" data-tag="仙侠 虐爱">
+          <div>
+            <h3>第二段：药庐旧事与未寄出的传音</h3>
+            <p>药庐少年的出现，把多年前一段未被记录的救治重新带出水面。宋青梧对药庐的态度冷淡得反常，顾云舟开始动摇对旧事的判断。这一段的对话密度高，情绪转折频繁，是作品中读者讨论最集中的部分。</p>
+          </div>
+          <span class="no">ch.09-20</span>
+        </article>
+        <article class="chapter" data-tag="师尊 虐爱">
+          <div>
+            <h3>第三段：律条之下的越界与沉默</h3>
+            <p>《青梧律》的条文被反复引用，每一次引用都像一道审视。顾云舟在结界外一夜未眠，宋青梧在阁中熄灭灯盏。两人之间最远的一次距离，恰是他们彼此最靠近的一次。</p>
+          </div>
+          <span class="no">ch.21-38</span>
+        </article>
+        <article class="chapter" data-tag="仙侠 虐爱">
+          <div>
+            <h3>第四段：护阵将倾与旧约浮出</h3>
+            <p>护阵出现裂痕，旧约的文字第一次被读出。宋青梧的身世与顾云舟的来历在此交汇，读者会明白此前所有伏笔都不是偶然。这一段的战斗描写克制而紧张，力量对抗引向的是人物处境，超出单纯的胜负之外。</p>
+          </div>
+          <span class="no">ch.39-58</span>
+        </article>
+        <article class="chapter" data-tag="师尊 仙侠">
+          <div>
+            <h3>第五段：背叛的假象与真实动机</h3>
+            <p>顾云舟的某些选择看上去像背叛，但书中给出的信息始终留有余地。向日葵在此做了一个大胆处理：让读者与宋青梧一起陷入误判，再在下一段温和地推翻。这也是《美人师尊沦陷记》被称作“耐读”的主要原因。</p>
+          </div>
+          <span class="no">ch.59-76</span>
+        </article>
+        <article class="chapter" data-tag="虐爱 HE倾向">
+          <div>
+            <h3>第六段：真相层层剥开与山门风波</h3>
+            <p>山门内部的争执、旧日盟友的立场变化、护阵代价的清算，在这一段集中爆发。配角的选择成为推动主角前行的关键，群像戏在这里得到充分展开，也让整个世界观从背景走向前台。</p>
+          </div>
+          <span class="no">ch.77-96</span>
+        </article>
+        <article class="chapter" data-tag="HE倾向 师尊">
+          <div>
+            <h3>第七段：重逢之后的选择与余韵</h3>
+            <p>真相落定后，宋青梧面临的不再是秘密，而是选择。顾云舟把主动权交还给她，这一段写得极缓，几乎全是留白。作品的情感落点也由此确定：救赎需要主动做出选择，不能只靠一个人单方面的付出。</p>
+          </div>
+          <span class="no">ch.97-128</span>
+        </article>
+      </div>
+      <p class="empty-note hidden" id="chapterEmpty">没有匹配的段落，试试其他关键词，或点击“全部”重置筛选。</p>
+    </div>
+  </section>
+
+  <!-- COMMENTS -->
+  <section id="comments" style="background:#fff;">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">读者说</span>
+        <h2>向日葵小说阅读上的读者讨论精选</h2>
+        <p>以下整理自读者社区的高赞讨论，围绕人物动机、伏笔回收与阅读体验展开，供新读者对照参考。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="comment">
+          <div class="comment-head">
+            <div class="avatar">林</div>
+            <b>林间雪</b><span>· 2026-11-18</span>
+          </div>
+          <p>最喜欢药庐那几章。看似随便写的生活细节，回看时每一条都有位置。</p>
+          <button class="comment-more" type="button">展开回复</button>
+          <div class="comment-reply hidden">同感，尤其是传音那一段，之前只觉得是铺垫，后面才明白是明线。向日葵在向日葵小说阅读的更新节奏也稳，追起来不累。</div>
+        </article>
+        <article class="comment">
+          <div class="comment-head">
+            <div class="avatar">陈</div>
+            <b>陈三更</b><span>· 2026-11-25</span>
+          </div>
+          <p>师尊文看过不少，《美人师尊沦陷记》难得没有把师尊写成工具人，她的犹豫是有来处的。</p>
+          <button class="comment-more" type="button">展开回复</button>
+          <div class="comment-reply hidden">同意。宋青梧的冷淡更像自保，她的每次退让其实都在往前一步。读到第五段才发现她从来没有真正推开过弟子。</div>
+        </article>
+        <article class="comment">
+          <div class="comment-head">
+            <div class="avatar">周</div>
+            <b>周晚灯</b><span>· 2026-11-29</span>
+          </div>
+          <p>节奏是慢的，但慢得有道理。前半程铺得踏实，后半程真相揭开时才有重量。</p>
+          <button class="comment-more" type="button">展开回复</button>
+          <div class="comment-reply hidden">慢热型作品，建议先读完第二段再决定去留，那里是情绪的第一个转折点。</div>
+        </article>
+        <article class="comment">
+          <div class="comment-head">
+            <div class="avatar">许</div>
+            <b>许知远</b><span>· 2026-12-01</span>
+          </div>
+          <p>网页端在向日葵小说阅读上看很舒服，字号和夜间模式都能调，追更时眼睛不累。</p>
+          <button class="comment-more" type="button">展开回复</button>
+          <div class="comment-reply hidden">手机端也可以，进度同步做得好，切换设备继续读不会掉章。</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">更新资讯</span>
+        <h2>近期动态与连载进度</h2>
+        <p>记录《美人师尊沦陷记》的更新节点、活动与读者关注事项，帮助追更读者不错过关键章节。</p>
+      </div>
+      <div class="grid" style="gap:.9rem;">
+        <article class="news-item">
+          <span class="date">2026-12-03</span>
+          <div>
+            <h3>第128章更新：《旧约终章》</h3>
+            <p>护阵旧约的文字全部读出，宋青梧做出选择。作者向日葵在章末附上简短说明，提到后续将进入收尾与番外阶段，感谢在向日葵小说阅读一路追更的读者。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <span class="date">2026-11-26</span>
+          <div>
+            <h3>作者访谈：关于“师尊该不该冷”</h3>
+            <p>向日葵在访谈中谈到，冷是一种保护色，不是性格标签。她希望宋青梧的每一次沉默都能被读者读成具体的理由，这也是她反复修改前二十章的原因。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <span class="date">2026-11-15</span>
+          <div>
+            <h3>读者票选：最难忘的伏笔回收</h3>
+            <p>社区发起的投票结果显示，“药庐传音”以明显优势排在首位，其次是“无人续写的旧约”与“药庐少年的那句提醒”。相关讨论帖已在向日葵小说阅读社区置顶。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <span class="date">2026-11-04</span>
+          <div>
+            <h3>番外预告：山门之外的三日</h3>
+            <p>作者透露番外将补写主线之外的三日行路，并加入药庐少年与师姐云栖的独立视角。具体上线时间以向日葵小说阅读平台公告为准。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:#fff;">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">常见问答</span>
+        <h2>阅读前的几个常见问题</h2>
+        <p>点击问题即可展开答案。若仍有疑问，可在评论区留言，或通过页面底部的投稿与反馈入口联系我们。</p>
+      </div>
+      <details class="faq" open>
+        <summary>《美人师尊沦陷记》是什么类型的作品？</summary>
+        <p>这是向日葵创作的古风仙侠言情小说，主打师尊题材与双向救赎。故事围绕青云台山门、护阵旧约与师徒名分展开，情感线克制但推进有力。</p>
+      </details>
+      <details class="faq">
+        <summary>在哪里可以阅读这本小说？</summary>
+        <p>作品首发于向日葵小说阅读平台，网页端与移动端同步更新，支持字号调节、夜间模式与阅读进度保存。本页仅作作品介绍与导读，实际阅读请前往平台正文页。</p>
+      </details>
+      <details class="faq">
+        <summary>新读者应该从哪一段读起？</summary>
+        <p>建议按主线顺序阅读。若时间有限，可先读第一段了解人事关系，再读第四段感受真相揭示的力度。本页章节导读提供了每一段的核心看点，方便自行取舍。</p>
+      </details>
+      <details class="faq">
+        <summary>作品是否已经完结？</summary>
+        <p>截至2026年12月3日，《美人师尊沦陷记》处于连载收尾阶段，主线已更新至第一百二十八章，后续将进入番外补写。具体完结时间以平台公告为准。</p>
+      </details>
+      <details class="faq">
+        <summary>如何参与读者讨论或投稿书评？</summary>
+        <p>可以在评论区展开回复，也可以使用页面右下方的投稿入口提交长评建议。我们会在整理后收录到读者讨论板块，并注明来源。</p>
+      </details>
+      <div style="margin-top:1.4rem;display:flex;gap:.8rem;flex-wrap:wrap;">
+        <button class="btn btn-primary" id="submitBtn" type="button">我要投稿书评</button>
+        <button class="btn btn-ghost" id="reportBtn" type="button" style="color:var(--main-deep);border-color:var(--line);background:#fff;">内容纠错反馈</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="wrap">
+      <div class="card" style="text-align:center;padding:2.4rem 1.4rem;background:linear-gradient(135deg,#f3eefc,#fdf4ea);">
+        <h2 style="margin:0 0 .6rem;color:var(--main-deep);">开始阅读《美人师尊沦陷记》</h2>
+        <p style="max-width:680px;margin:0 auto 1.3rem;color:var(--ink-soft);">从青云台的第一场雪读起，看宋青梧与顾云舟如何在名分与真心之间走完这一段路。作品在向日葵小说阅读持续更新，本页导读随章节同步调整。</p>
+        <a class="btn btn-primary" href="#chapters">回到章节导读</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>美人师尊沦陷记</h4>
+        <p>向日葵创作的仙侠言情作品专题页，围绕《美人师尊沦陷记》的人物、世界观与连载进度提供导读与资讯，帮助读者在向日葵小说阅读更顺畅地进入故事。</p>
+        <p>本页内容为作品介绍与读者讨论整理，实际阅读体验以平台正文为准。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <p><a href="#intro">作品档案</a></p>
+        <p><a href="#world">世界观设定</a></p>
+        <p><a href="#chapters">章节导读</a></p>
+        <p><a href="#comments">读者评论</a></p>
+      </div>
+      <div>
+        <h4>更多信息</h4>
+        <p><a href="#news">更新资讯</a></p>
+        <p><a href="#faq">常见问答</a></p>
+        <p><a href="#top">回到页面顶部</a></p>
+        <p><a href="#chapters">按标签筛选段落</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 美人师尊沦陷记专题 · 向日葵原创书城</span>
+      <span>页面更新于 2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+    <button class="modal-close" id="modalClose" type="button">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      Array.prototype.forEach.call(siteNav.querySelectorAll('a'), function(a){ a.classList.remove('active'); });
+      e.target.classList.add('active');
+    }
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.classList.toggle('on', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeBtn.firstChild.nodeValue = liked ? '♥ 已点赞 ' : '♡ 点赞 ';
+    showToast(liked ? '感谢支持，已记录你的喜欢' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('on', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.textContent = faved ? '★ 已加入书单' : '☆ 加入书单';
+    showToast(faved ? '已加入书单，可在向日葵小说阅读书架查看' : '已从书单移除');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制，可分享给书友');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('已生成分享提示：把本页链接发给书友，一起追更《美人师尊沦陷记》');
+  });
+
+  /* 标签筛选（作品档案） */
+  var tagRow = document.getElementById('tagRow');
+  tagRow.addEventListener('click', function(e){
+    if(e.target.classList.contains('tag')){
+      Array.prototype.forEach.call(tagRow.querySelectorAll('.tag'), function(t){ t.classList.remove('selected'); });
+      e.target.classList.add('selected');
+      showToast('已按“' + e.target.textContent + '”筛选阅读线索');
+    }
+  });
+
+  /* 章节搜索 + 标签筛选 */
+  var chapterSearch = document.getElementById('chapterSearch');
+  var chapterTags = document.getElementById('chapterTags');
+  var chapterList = document.getElementById('chapterList');
+  var chapterEmpty = document.getElementById('chapterEmpty');
+  var chapters = Array.prototype.slice.call(chapterList.querySelectorAll('.chapter'));
+  var currentTag = 'all';
+
+  function filterChapters(){
+    var q = chapterSearch.value.trim().toLowerCase();
+    var visible = 0;
+    chapters.forEach(function(ch){
+      var tags = (ch.getAttribute('data-tag') || '').split(/\s+/);
+      var tagOk = currentTag === 'all' || tags.indexOf(currentTag) !== -1;
+      var text = ch.textContent.toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = tagOk && qOk;
+      ch.classList.toggle('hidden', !show);
+      if(show) visible++;
+    });
+    chapterEmpty.classList.toggle('hidden', visible !== 0);
+  }
+
+  chapterSearch.addEventListener('input', filterChapters);
+  chapterTags.addEventListener('click', function(e){
+    if(e.target.classList.contains('tag')){
+      Array.prototype.forEach.call(chapterTags.querySelectorAll('.tag'), function(t){ t.classList.remove('selected'); });
+      e.target.classList.add('selected');
+      currentTag = e.target.getAttribute('data-tag');
+      filterChapters();
+    }
+  });
+
+  /* 评论展开 */
+  Array.prototype.forEach.call(document.querySelectorAll('.comment-more'), function(btn){
+    btn.addEventListener('click', function(){
+      var reply = btn.nextElementSibling;
+      if(!reply) return;
+      var hidden = reply.classList.toggle('hidden');
+      btn.textContent = hidden ? '展开回复' : '收起回复';
+    });
+  });
+
+  /* 弹窗 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modal.classList.add('show');
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+  }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    openModal('投稿入口',
+      '书评投稿已开放。请将你的长评内容与阅读段落摘录发送至专题编辑邮箱，我们会在整理后收录到读者讨论板块，并注明来源。投稿前请确认内容原创，避免涉及剧透标注不足。');
+  });
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('内容纠错反馈',
+      '感谢你帮助我们修正页面信息。若发现章节导读、作品档案或更新资讯存在偏差，请说明具体位置与正确内容，我们会在核实后更新。当前页面版本为 2026年12月3日。');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
